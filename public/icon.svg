@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="lightning" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#eab308" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="512" height="512" rx="128" fill="#111216" />
+  <!-- Glossy Browser Window Outline -->
+  <rect x="76" y="96" width="360" height="320" rx="32" fill="none" stroke="url(#glow)" stroke-width="12" opacity="0.85" />
+  <!-- Top Bar Lights -->
+  <circle cx="120" cy="136" r="10" fill="#ef4444" />
+  <circle cx="150" cy="136" r="10" fill="#eab308" />
+  <circle cx="180" cy="136" r="10" fill="#22c55e" />
+  <!-- Address Bar outline -->
+  <rect x="210" y="120" width="200" height="32" rx="16" fill="#1e2025" stroke="#2d2f34" stroke-width="3" />
+  <!-- Big shiny Lightning Bolt -->
+  <path d="M280 160 L180 300 L260 300 L220 400 L340 250 L260 250 Z" fill="url(#lightning)" />
+</svg>
